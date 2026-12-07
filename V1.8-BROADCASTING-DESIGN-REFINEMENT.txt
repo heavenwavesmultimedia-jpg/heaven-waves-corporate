@@ -1,0 +1,11 @@
+HEAVEN WAVES MULTIMEDIA CORPORATE WEBSITE — VERSION 1.8
+
+Broadcasting page design refinement
+
+1. Reworked the official Heaven Waves TV and Heaven Waves Radio banner display to use the full 16:9 artwork ratio. The image width now follows the card width, avoiding the small centered artwork and large side gutters seen in the v1.7 review screenshot.
+2. Increased visual breathing room and added a restrained border/shadow treatment to the two brand cards.
+3. Added a subtle light technical background to the Broadcasting showcase section: fine network dots, faint connecting-line motifs, soft blue/violet glow and a large low-contrast orbital ring. Text and artwork remain clear and readable.
+4. Preserved the Broadcasting page content, official TV/Radio assets, corporate navigation, and independent-platform handoff.
+5. No changes to the separate Heaven Waves TV & Radio application, database, streaming services, or production infrastructure.
+
+Installation: extract this complete project over the existing corporate project after making a backup. Preserve the existing .env file. Run npm install, npm run build, then npm run dev. The package's production build has not been verified in this environment because dependency installation timed out; verify locally before deployment.

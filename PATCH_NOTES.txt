@@ -1,0 +1,11 @@
+Heaven Waves Multimedia Corporate Website — v1.3 focused correction
+
+Apply this ZIP to the root of the existing corporate project folder.
+
+Changes:
+- Replaces the header logo asset with the exact HWM LOGO.png supplied by the owner.
+- Header logo is displayed once only, at the top navigation; no black background panel is applied.
+- Removes the three floating white hero cards (TV & Radio, Ideas & Platforms, Stories & Experiences).
+- Preserves the existing hero background, gradients, mesh, circular rings, center MEDIA / CONNECTED WORLDS mark, and bottom ribbon.
+
+No TV & Radio application files, backend, database, streaming, or Android files are included.

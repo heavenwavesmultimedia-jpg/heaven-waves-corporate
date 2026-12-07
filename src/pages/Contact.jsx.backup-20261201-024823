@@ -1,0 +1,36 @@
+import React from 'react';
+import { Mail, MapPin, ArrowUpRight, Send, MessageSquare, Phone, Navigation, MapPinned } from 'lucide-react';
+import SectionHeading from '../components/SectionHeading.jsx';
+
+const mapUrl = 'https://maps.app.goo.gl/mk7CNNAc9fFtjyHAA';
+const enquiryRecipient = 'admin@heavenmultimedia.com';
+const publicEmails = ['admin@heavenwavesmultimedia.com', 'heavenwavesmultimedia@gmail.com'];
+
+export default function Contact() {
+ const [status,setStatus]=React.useState('');
+ function submit(e){
+  e.preventDefault();
+  const fd=new FormData(e.currentTarget);
+  const name=String(fd.get('name')||'').trim();
+  const reply=String(fd.get('email')||'').trim();
+  const subject=String(fd.get('subject')||'General enquiry').trim();
+  const message=String(fd.get('message')||'').trim();
+  if(!name||!reply||!message){setStatus('Please complete your name, email address and message.');return;}
+  const body=`Name: ${name}\nReply email: ${reply}\nTelephone: ${String(fd.get('telephone')||'').trim()}\n\n${message}`;
+  window.location.href=`mailto:${enquiryRecipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  setStatus(`Your email application should open with the enquiry addressed to ${enquiryRecipient}. Please send it from there.`);
+ }
+ return <>
+  <section className="page-hero"><div className="container"><div className="eyebrow eyebrow-hero"><span className="eyebrow-line"/> GET IN TOUCH</div><h1>Let's start a <em>conversation.</em></h1><p>Contact Heaven Waves Multimedia for enquiries, project discussions and collaboration.</p><div className="breadcrumb">Home <span>/</span> Contact</div></div></section>
+  <section className="section-pad"><div className="container contact-layout"><div className="contact-copy"><SectionHeading eyebrow="CONNECT WITH THE COMPANY" title="We would be glad" accent="to hear from you."/><p className="large-copy">Reach our team by telephone, email or visit our location in Agona Bewadze.</p>
+    <div className="contact-detail"><span><Phone/></span><div><small>TELEPHONE</small><strong><a href="tel:+233246093380">+233 24 609 3380</a></strong><strong><a href="tel:+233244970167">+233 24 497 0167</a></strong></div></div>
+    <div className="contact-detail"><span><Mail/></span><div><small>EMAIL</small>{publicEmails.map(address=><strong key={address}><a href={`mailto:${address}`}>{address}</a></strong>)}</div></div>
+    <div className="contact-detail"><span><MapPin/></span><div><small>PHYSICAL LOCATION</small><strong>Agona Bewadze, on the Kwanyako–Akraman Road</strong></div></div>
+    <div className="contact-detail"><span><Navigation/></span><div><small>POSTAL ADDRESS</small><strong>P.O. Box SW 445, Agona Swedru, Central Region, Ghana</strong></div></div>
+    <div className="contact-detail"><span><MapPinned/></span><div><small>GHANAPOST GPS</small><strong>CG-3320-2068</strong></div></div>
+    <a className="button button-dark contact-map-link" href={mapUrl} target="_blank" rel="noreferrer">Open our location in Google Maps <ArrowUpRight size={16}/></a>
+    <div className="map-frame"><iframe title="Heaven Waves Multimedia location map" src="https://www.google.com/maps?output=embed&q=CG-3320-2068" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen/><a href={mapUrl} target="_blank" rel="noreferrer">View the supplied Google Maps pin <ArrowUpRight size={14}/></a></div>
+  </div>
+  <form className="contact-form" onSubmit={submit}><div className="form-heading"><span><MessageSquare/></span><div><small>BUSINESS ENQUIRY</small><h2>Send us a message</h2></div></div><label>Your name<input name="name" autoComplete="name" required placeholder="Enter your name"/></label><label>Email address<input name="email" type="email" autoComplete="email" required placeholder="you@example.com"/></label><label>Telephone (optional)<input name="telephone" type="tel" autoComplete="tel" placeholder="Your contact number"/></label><label>Subject<input name="subject" placeholder="What is your enquiry about?"/></label><label>Message<textarea name="message" rows="5" required placeholder="Tell us a little about your enquiry..."/></label><button className="button button-dark" type="submit">Prepare enquiry <Send size={16}/></button>{status&&<p className="form-status" role="status">{status}</p>}<small className="form-note">Enquiries are addressed to {enquiryRecipient}. This form opens the visitor’s email application to send the message; it does not submit directly to a server. A server-backed form can be connected after an approved mail-service endpoint is provided.</small></form></div></section>
+ </>;
+}

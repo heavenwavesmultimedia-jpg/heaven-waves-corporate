@@ -1,0 +1,5 @@
+Version 1.9 - Broadcasting banner fit correction
+- Replaced previously cropped/resized TV and Radio assets with the exact full-resolution original banner graphics supplied by the owner.
+- Updated the Broadcasting page images to use contain rather than cover so the complete banner artwork remains visible.
+- Kept the existing card layout, network-pattern background, text, links, and independent broadcasting architecture unchanged.
+- No changes to the separate Heaven Waves TV & Radio application or its backend.

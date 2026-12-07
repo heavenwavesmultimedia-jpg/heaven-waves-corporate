@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# local backups (not part of the website)
+BACKUP*/
+_backup*/
+_speedup_backup*/

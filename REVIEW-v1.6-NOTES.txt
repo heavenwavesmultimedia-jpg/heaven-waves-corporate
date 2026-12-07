@@ -1,0 +1,25 @@
+HEAVEN WAVES MULTIMEDIA CORPORATE WEBSITE — v1.6 HOMEPAGE REVIEW
+
+This package is a complete project replacement built from the supplied v1.1 project and the previously applied v1.4 and v1.5 corrections. It preserves the corrected transparent company logo and the approved corporate/portfolio scope.
+
+CHANGES
+1. Removed all three floating white cards from the homepage hero: TV & Radio, Ideas & Platforms, and Stories & Experiences.
+2. Preserved the navy hero background, orbital rings, central antenna/media symbol, MEDIA / CONNECTED WORLDS wording, and creativity/communication/technology ribbon.
+3. Rebuilt the homepage around the complete Heaven Waves Multimedia corporate profile rather than presenting the company as primarily a broadcaster.
+4. Added company overview, vision, mission, core values, six service areas, working process and contact call-to-action.
+5. Updated About and Services pages to reflect the supplied corporate profile.
+6. Added supplied telephone numbers, physical location, postal address, GhanaPost GPS address and Google Maps share link to Contact page.
+7. Added an embedded map view using the supplied GhanaPost GPS address and a direct link to the exact Google Maps share URL.
+8. The broadcasting platform remains a separate destination. No TV & Radio application, Supabase, streaming, authentication or production files are included or changed. EduSpry is not promoted or displayed.
+
+INSTALLATION
+- Extract this ZIP to a temporary folder first.
+- Back up the current project folder.
+- Copy the contents of the extracted Heaven-Waves-Multimedia-Corporate folder over the existing project folder, allowing replacement of the included files.
+- Do not delete your existing .env file. The ZIP includes .env.example only. Keep your current .env and its broadcasting URL configuration.
+- In PowerShell, from the project folder run: npm install
+- Then run: npm run dev
+- Open the local URL printed by Vite and review the homepage and Contact page.
+
+VALIDATION NOTE
+A production build could not be run in this environment because npm dependency installation timed out and Vite was therefore unavailable here. Please run npm install and npm run build locally; report any terminal error before proceeding to deployment.

@@ -1,0 +1,7 @@
+HEAVEN WAVES MULTIMEDIA CORPORATE WEBSITE — v1.7
+
+Broadcasting page corrections:
+- Replaced generic TV and Radio symbols with crops of the official Heaven Waves TV and Heaven Waves Gospel Radio artwork supplied by the owner.
+- Removed the complete “Separate by design” internal notice panel and its explanation.
+- Preserved the existing page structure, broadcast platform handoff configuration, corporate website architecture and all other pages.
+- No files from the independent TV & Radio application or its backend were modified.
